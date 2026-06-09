@@ -1,0 +1,222 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: brown;
+}
+
+#form{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 32px;
+    height: 100%;
+}
+
+.btn{
+    background-color:brown ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.3s;
+    gap: 8px;
+    box-shadow:  0px 10px 15px -3px rgba(0, 0, 0, 0.596);
+}
+
+.btn:hover{
+    background-color: #b3afaf;
+
+}
+#form-container{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    height: 100%;
+    background-color: #ebb7b7;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.596);
+
+   
+}
+ #form-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+
+#form-title{
+    font-weight: 500;
+    color: #272727 ;
+    position: relative;
+
+
+}
+
+#form-title::after{
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 3px;
+    border-radius: 30px;
+    background-color: brown;
+    left: 0;
+    bottom: 0;
+
+}
+
+#input-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+
+}
+.form-label{
+font-size: 12px;
+color: #272727;
+font-weight: 500;
+}
+
+.input-field{
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 7px;
+    box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.596);;
+}
+
+.input-field i {
+    display: flex;
+    align-items: center;
+    width: 30px;
+    height: 20px;
+    color:#272727;
+    background-color: #c7a5a59d;
+    border-radius: 8px;
+    padding: 5px 5px;
+
+}
+
+.input-field .password-icon:hover{
+    cursor: pointer;
+    color:#b3afaf;
+}
+.form-control{
+padding: 10px;
+width: 100%;
+border: none;
+border-radius: 8px;
+}
+
+.form-control:focus{
+    outline: none;
+}
+
+.input-box .input-field:focus-within{
+    outline: 2px solid brown;
+
+}
+
+input:-webkit-autofill{
+    -webkit-box-shadow: 0 0 0 1000px white inset !important;
+    color: #000;
+}
+
+.radio-container {
+     grid-column: span 2;
+    
+    
+}
+
+#gender-inputs{
+display: flex;
+gap: 20px;
+margin: 12px;
+
+}
+#success-box{
+    display: none;
+    background-color: #dcfce7;
+    color: #15803d;
+    border: 1px solid #22c55e;
+    border-radius: 8px;
+    padding: 12px;
+    margin-top: 16px;
+    text-align: center;
+    font-weight: 500;
+}
+
+#success-box.show{
+    display: block;
+}
+.radio-box{
+    display: flex;
+    gap: 4px;
+    align-items: center;
+
+}
+
+
+.error{
+    color: red;
+    font-size: 12px;
+    margin-top: 4px;
+    max-width: 200px;
+}
+
+.input-box.invalid .form-label {
+    color: #dc2626;
+}
+
+.input-box.invalid .input-field {
+    outline: 2px solid #dc2626;
+}
+
+.input-box.valid .form-label{
+    color: #22c55e;
+}
+
+.input-box.valid .input-field {
+    outline: 2px solid #22c55e;
+}
+
+.radio-container.invalid #form-radio {
+    color: #dc2626;
+}
+
+.radio-container.valid #form-radio {
+    color: #22c55e;
+}
+
+
+@media screen and (max-width: 500px) {
+    #form-container {
+        width: 100%;
+        min-height: 100vh;
+        padding: 32px;
+    }
+
+    #input-container {
+        grid-template-columns: 1fr;
+    
+    }
+
+    .form-control[type="date"] {
+        background-color: #fff;
+    }
+}
